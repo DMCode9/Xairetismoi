@@ -1,6 +1,11 @@
 # Χαιρετισμοί της Θεοτόκου
 
-Μία Android εφαρμογή (Android App) που περιέχει τους Χαιρετισμούς της Θεοτόκου (Ακάθιστος Ύμνος). Είναι ειδικά σχεδιασμένη για να διευκολύνει τον χρήστη στην ανάγνωση, με σεβασμό στην ορθόδοξη παράδοση.
+![Kotlin](https://img.shields.io/badge/Kotlin-purple?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-API%2028%2B-green?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Compose-Material%203-blue?style=flat-square&logo=jetpackcompose&logoColor=white)
+![License](https://img.shields.io/badge/License-Free-green?style=flat-square)
+
+Μία Android εφαρμογή (Android App) που περιέχει τους Χαιρετισμούς της Θεοτόκου (Ακάθιστος Ύμνος). 
 
 ## 📱 Χαρακτηριστικά
 
@@ -29,4 +34,4 @@
 
 ## 📜 Άδεια
 
-Η εφαρμογή διατίθεται δωρεάν για προσωπική, πνευματική ωφέλεια.
+Η εφαρμογή διατίθεται δωρεάν.
